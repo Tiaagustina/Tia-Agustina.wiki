@@ -25,7 +25,7 @@ Langkah-Langkah :
 
 ![20200717_230539](https://user-images.githubusercontent.com/62325222/87808017-3a251080-c883-11ea-9bb7-f999b89c1111.png)
 
-6. Setelah itu Klik Menambahkan Data dan tambahkan data yang kita inginkan
+6. Apabila ingin Menambahkan Data dan Klik Menambahkan data dan Tambahkan data sesuai keinginan kita
 
 ![20200717_221332](https://user-images.githubusercontent.com/62325222/87805268-41e2b600-c87f-11ea-882d-c63aa857c140.png)
 
