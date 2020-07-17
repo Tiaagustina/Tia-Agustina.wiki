@@ -19,11 +19,11 @@ Langkah-Langkah :
 
 4. Lalu masukkan email dan password untuk login 
 
-![20200717_205655](https://user-images.githubusercontent.com/62325222/87805023-e87a8700-c87e-11ea-9fe2-2d1eb23f3207.png)
+![20200717_230121](https://user-images.githubusercontent.com/62325222/87808029-401af180-c883-11ea-9aa9-017cb433e9e5.png)
 
 5.Berikut ini adalah tampilan pada halaman user
 
-![20200717_221025](https://user-images.githubusercontent.com/62325222/87805241-38f1e480-c87f-11ea-99d1-4769bccc3b24.png)
+![20200717_230539](https://user-images.githubusercontent.com/62325222/87808017-3a251080-c883-11ea-9bb7-f999b89c1111.png)
 
 6. Setelah itu Klik Menambahkan Data dan tambahkan data yang kita inginkan
 
